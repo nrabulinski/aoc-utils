@@ -7,5 +7,5 @@ members = [
 
 [workspace.dependencies]
 color-eyre = "0.6.5"
-regex = "1.12.2"
-rangemap = "1.7.0"
+regex = "1.13.2"
+rangemap = "1.9.0"
